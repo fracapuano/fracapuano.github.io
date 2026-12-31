@@ -40,7 +40,7 @@ const Index = () => {
             </p>
             <p className="mb-4 leading-relaxed">
               I like chatting about (1) Research, (2) <a href="https://x.com/_fracapuano/status/1517495613788721155/photo/1" target="_blank" rel="noopener noreferrer">Reinforcement Learning</a>, 
-              (3) <a href="https://open.spotify.com/album/5xQz73Q2PPi3xeoLrg1uce?si=J_T92eMcTASY3HJ0c2Zhsw" target="_blank" rel="noopener noreferrer">Blues</a>, (4) <Link to="/blog/bjj">BJJ</Link>, and  (5) <Link to="/blog/two-years-of-travels">travelling</Link> (usually in this order).
+              (3) <a href="https://open.spotify.com/album/5xQz73Q2PPi3xeoLrg1uce?si=J_T92eMcTASY3HJ0c2Zhsw" target="_blank" rel="noopener noreferrer">Blues</a>, (4) <Link to="/blog/bjj">BJJ</Link>, and  (5) <Link to="/travels">travelling</Link> (usually in this order).
             </p>
             <p className="text-sm text-muted-foreground">
               <a href="mailto:capuano@robots.ox.ac.uk">capuano@robots.ox.ac.uk</a>

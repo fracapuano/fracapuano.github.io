@@ -11,6 +11,7 @@ const Layout = ({ children }: LayoutProps) => {
     { href: "/", label: "Home" },
     { href: "/publications", label: "Publications" },
     { href: "/blog", label: "Blog" },
+    { href: "/travels", label: "Travels" },
   ];
 
   const isActive = (path: string) => {
