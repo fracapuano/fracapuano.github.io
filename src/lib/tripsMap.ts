@@ -15,7 +15,7 @@ export interface TripsMap {
   destroy: () => void;
 }
 
-const formatDate = (date: string) => {
+export const formatDate = (date: string) => {
   const [year, month, day] = date.split("-").map(Number);
   return new Date(year, (month || 1) - 1, day || 1).toLocaleDateString("en-GB", {
     year: "numeric",
@@ -218,9 +218,19 @@ export async function createTripsMap(canvas: HTMLCanvasElement, onHover: (text: 
     if (e.pointerType === "mouse") hover(-1);
   };
   const onClick = (e: MouseEvent) => hover(hit(e));
+  const onKey = (e: KeyboardEvent) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const move = { ArrowLeft: [80, 0], ArrowRight: [-80, 0], ArrowUp: [0, 80], ArrowDown: [0, -80] }[e.key];
+    if (move) selection.call(behaviour.translateBy, move[0] / view.k, move[1] / view.k);
+    else if (e.key === "+" || e.key === "=") selection.call(behaviour.scaleBy, 1.5);
+    else if (e.key === "-") selection.call(behaviour.scaleBy, 1 / 1.5);
+    else return;
+    e.preventDefault();
+  };
   canvas.addEventListener("pointermove", onMove);
   canvas.addEventListener("pointerleave", onLeave);
   canvas.addEventListener("click", onClick);
+  canvas.addEventListener("keydown", onKey);
 
   let started = false;
   const observer = new ResizeObserver(() => {
@@ -252,6 +262,7 @@ export async function createTripsMap(canvas: HTMLCanvasElement, onHover: (text: 
       canvas.removeEventListener("pointermove", onMove);
       canvas.removeEventListener("pointerleave", onLeave);
       canvas.removeEventListener("click", onClick);
+      canvas.removeEventListener("keydown", onKey);
     },
   };
 }
