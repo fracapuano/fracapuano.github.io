@@ -1,0 +1,41 @@
+country,city,date,home
+Austria,Vienna,,
+Belgium,Brussels,,
+Brazil,Rio de Janeiro,,
+Canada,Edmonton,,
+Canada,Toronto,,
+Czechia,Prague,,yes
+France,Lille,,
+France,Nice,,
+France,Paris,,yes
+Germany,Berlin,,
+Germany,Munich,,
+Greece,Athens,,
+Italy,Bologna,,
+Italy,Florence,,
+Italy,Genoa,,
+Italy,La Maddalena,,
+Italy,Matera,,
+Italy,Milan,,yes
+Italy,Naples,,
+Italy,Padova,,
+Italy,Palermo,,
+Italy,Perugia,,
+Italy,Rome,,yes
+Italy,Turin,,yes
+Luxembourg,Luxembourg,,
+Netherlands,Amsterdam,,
+Poland,Kraków,,
+Portugal,Faro,,
+Spain,Barcelona,,
+Sweden,Stockholm,,
+Switzerland,Bern,,
+Switzerland,Lausanne,,
+Switzerland,Zürich,,
+United Kingdom,London,,
+United Kingdom,Oxford,,yes
+United States,Boston,,
+United States,Los Angeles,,
+United States,New York,,
+United States,San Diego,,
+United States,San Francisco,,

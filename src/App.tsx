@@ -7,6 +7,7 @@ import Index from "./pages/Index";
 import Publications from "./pages/Publications";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
+import Travels from "./pages/Travels";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ const App = () => (
           <Route path="/publications" element={<Publications />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
+          <Route path="/travels" element={<Travels />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
